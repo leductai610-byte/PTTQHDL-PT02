@@ -1,0 +1,12 @@
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+scikit-learn
+mlxtend
+statsmodels
+networkx
+openpyxl
+pyarrow
+streamlit
